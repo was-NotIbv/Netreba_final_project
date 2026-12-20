@@ -1,0 +1,150 @@
+/* Загальні налаштування */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto Condensed", Arial, sans-serif;
+  background-color: #1d2659;
+  color: #fcfafc;
+  a:link { color: #d9f1fc; }     
+  a:visited { color: #aee2fc; }   
+  a:hover { color: #1e88e5; }      
+  a:active { color: #f00; }     
+}
+
+/* Шапка сайту */
+header {
+  background-color: #0f1536;
+  padding: 16px 20px 14px;
+  border-bottom: 6px solid #72AFE6;
+}
+
+.header-top {
+  max-width: 1100px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.45);
+}
+
+.header-top img {
+  width: 290px;
+  height: auto;
+  display: block;
+}
+
+/* Панель навігації */
+nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  background-color: #002A8B;
+  padding: 14px 10px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fcfafc;
+  font-size: 1.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  text-decoration: underline;
+}
+
+/* Основний вміст: ліва стаття + права бічна панель */
+main {
+  background-color: #0f1536;
+  padding: 14px;
+  border-bottom: 6px solid #72AFE6;
+  display: flex;
+  gap: 14px;
+}
+
+article,
+aside {
+  background-color: #0c1752;
+  padding: 20px 24px;
+}
+
+article {
+  flex: 2.3;
+}
+
+aside {
+  flex: 1;
+}
+
+article h2,
+aside h2 {
+  margin: 0 0 18px;
+  text-align: center;
+  font-family: "Cinzel Decorative", Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+article p {
+  font-size: 1.15rem;
+  line-height: 1.45;
+  margin: 0 0 16px;
+}
+
+/* Підвал */
+footer {
+  background-color: #0c1752;
+  padding: 18px 20px;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+footer p {
+  margin: 0 0 14px;
+}
+
+footer p:last-child {
+  margin-bottom: 0;
+}
+
+footer a {
+  color: #70cf48;
+}
+
+/* Адаптація для вузьких екранів */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  .header-top {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

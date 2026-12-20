@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Форми</title>
+    <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+  <form action="test.php" metod="get">
+    <div>
+      <label for="name">Ім'я</label><br />
+      <input type="text" name="name" id="name" placeholder="Введіть Ваше ім'я">
+    </div>
+    <div>
+      Більше подобаються<br />
+      <input type="radio" name="like" value="cats" id="likeCats"><label for="likeCats">Котики</label>
+      <input type="radio" name="like" value="dogs" id="likeDogs"><label for="likeDogs">Песики</label>
+      <input type="radio" name="like" value="buns" id="likeBunnies"><label for="likeBunnies">Зайчики</label>
+    </div>
+    <div>
+      <label for="education">Зараз навчаюсь</label><br />
+      <select name="education" id="education">
+        <option value="none">Не вказано</option>
+        <option value="school">У школі</option>
+        <option value="univer">У ВНЗ</option>
+        <option value="other">Інше</option>
+      </select>
+    </div>
+    <div>
+      <label for="zodiac">Ваш знак зодіаку</label><br />
+      <select name="zodiac" id="zodiac">
+        <option value="none">Не вказано</option>
+        <option value="aries">Овен</option>
+        <option value="pisces">Риби</option>
+        <option value="aquarius">Водолій</option>
+        <option value="capricorn">Козеріг</option>
+        <option value="sagittarius">Стрілець</option>
+        <option value="scorpio">Скорпіон</option>
+        <option value="libra">Терези</option>
+        <option value="virgo">Діва</option>
+        <option value="leo">Лев</option>
+        <option value="cancer">Рак</option>
+        <option value="gemini">Близнюки</option>
+        <option value="taurus">Телець</option>
+      </select>
+    </div>
+    <div>
+      <label for="agree">Згода на обробку персональних даних</label>
+      <input type="checkbox" name="agree" id="agree" value="1">
+    </div>
+    <div>
+      <button type="reset">Очистити форму</button>
+      <button type="submit">Відправити дані</button>
+    </div>
+  </form>
+  <script src="forms.js"></script>
+</body>
+</html>
